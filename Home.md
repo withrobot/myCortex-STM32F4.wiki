@@ -1,3 +1,6 @@
+
+![myCortex-STM32F4](img/myCortex-STM32F4.png)
+
 myCortex-STM32F4 MCU 보드를 쉽고 빠르게 활용하세요!
 
 1. [myCortex-STM32F4 소개](wiki/myCortex-STM32F4)
