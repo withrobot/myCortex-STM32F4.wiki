@@ -11,7 +11,7 @@ myCortex-STM32F4 MCU 보드를 쉽고 빠르게 활용하세요!
 
 # 다운로드
 
-* [회로도](wiki/download/myCortex-STM32F4_SCH.pdf)
-* IAR EWARM 6.7
+* [회로도](wiki/download/myCortex-STM32F4_SCH.pdf) rev. A1
+* [IAR EWARM 6.7](http://webhard.withrobot.com/webhard/download?file=withrobot1412673886495.exe)
 * [Source Tree](http://www.sourcetreeapp.com/)
 * [ST Flash Loader Demonstration](wiki/download/stsw-mcu005.zip) ver.2.6.0
