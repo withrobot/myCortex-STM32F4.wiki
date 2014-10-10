@@ -1,5 +1,5 @@
 
-![myCortex-STM32F4](wiki/img/myCortex-STM32F4.png)
+![myCortex-STM32F4](wiki/img/myCortex-STM32F4.jpg)
 
 myCortex-STM32F4 MCU 보드를 쉽고 빠르게 활용하세요!
 
