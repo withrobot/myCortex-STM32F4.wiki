@@ -18,6 +18,11 @@ PLL은 1MHz의 클럭 입력을 받아 이를 최대 336MHz로 높인 후 최종
 
 SYSCLK는 HSI, HSE, PLL 출력 중 하나로 설정될 수 있습니다. 
 
+아래 그림은 STM32F4의 클럭을 요약한 것입니다. MCU를 제대로 사용하기 위해서는 클럭 시스템을 이해하는 것이 가장 중요하며, 이 그림은 앞으로 자주 보게 될 것입니다.
+
+![clock](img/systemclock/clock_configuration.jpg)
+
+
 myCortex-STM32F4의 예제 소스에서는 drv/system_stm32f4xx.c 파일의 SetSysClock() 함수에서 SYSCLK 설정을 합니다. 보드에 장착된 8MHz 크리스털을 이용해 HSE 오실레이터를 기동하고, 이를 PLL 입력으로 연결해서 최종적으로 168MHz 클럭 출력을 SYSCLK로 사용합니다.
 
 
