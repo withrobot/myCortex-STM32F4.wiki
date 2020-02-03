@@ -15,7 +15,7 @@ myCortex-STM32F4 MCU 보드를 쉽고 빠르게 활용하세요!
 * [회로도](wiki/download/myCortex-STM32F4_SCH.pdf) rev. A1
 * [예제 소스](https://github.com/withrobot/myCortex-STM32F4/archive/master.zip)
 * [STM32F407VE datasheet](wiki/download/stm32f405_407.pdf) rev. 4
-* [STM32F4 series reference manual](wiki/download/STM32F4 Reference Manual.pdf) rev. 7
+* [STM32F4 series reference manual](wiki/download/STM32F4%20Reference%20Manual.pdf) rev. 7
 * [IAR EWARM 6.7](http://www.withrobot.com/?wpdmact=process&did=MTI5LmhvdGxpbms=)
 * [Source Tree](http://www.sourcetreeapp.com/)
 * [ST Flash Loader Demonstration](wiki/download/stsw-mcu005.zip) ver.2.6.0
